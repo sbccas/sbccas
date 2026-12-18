@@ -60,6 +60,24 @@
     "status": "active"
   },
   {
+    "name": "Big-Data-and-Cloud-Based-Machine-Learning",
+    "url": "https://github.com/sbccas/Big-Data-and-Cloud-Based-Machine-Learning",
+    "description": "CloudML Learning Lab — Subject 603: Big Data and Cloud-Based Machine Learning (SBCCAS, VNSGU T.Y. B.Sc. Data Science Sem VI)",
+    "category": "General",
+    "courses": [
+      "BCA",
+      "BCA - AI",
+      "B.Sc. Data Science & Analytics",
+      "B.Sc. IT"
+    ],
+    "technologies": [
+      "TypeScript"
+    ],
+    "featured": false,
+    "level": "All Levels",
+    "status": "active"
+  },
+  {
     "name": "Big-Data-Handling-and-Management-for-Machine-Learning-Applications",
     "url": "https://github.com/sbccas/Big-Data-Handling-and-Management-for-Machine-Learning-Applications",
     "description": "⚡ DS-505: Complete interactive curriculum, PySpark notebooks, Scikit-learn pipelines & Hugging Face LLM resources for B.Sc. Data Science & Analytics (Sem 5) at SBCCAS (VNSGU).",
