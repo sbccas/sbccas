@@ -181,6 +181,24 @@
     "status": "active"
   },
   {
+    "name": "CSharp-DotNet-Programming",
+    "url": "https://github.com/sbccas/CSharp-DotNet-Programming",
+    "description": "Verified academic repository in the SBCCAS ecosystem.",
+    "category": "General",
+    "courses": [
+      "BCA",
+      "BCA - AI",
+      "B.Sc. Data Science & Analytics",
+      "B.Sc. IT"
+    ],
+    "technologies": [
+      "TypeScript"
+    ],
+    "featured": false,
+    "level": "All Levels",
+    "status": "active"
+  },
+  {
     "name": "data-analytics-using-python",
     "url": "https://github.com/sbccas/data-analytics-using-python",
     "description": "This course aims to introduce students to data analytics techniques using Python, with a focus on Exploratory Data Analysis (EDA), regression, and supervised learning. It equips learners with practical skills in handling data, automating EDA, and applying machine learning concepts in real-world scenarios.",
